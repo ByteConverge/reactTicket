@@ -6,7 +6,7 @@ import Layout from './components/layout/Layout';
 import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
-import Dashboard from './pages/DashBoard';
+import Dashboard from './pages/Dashboard';
 import Tickets from './pages/Tickets';
 
 const ProtectedRoute = ({ children }) => {
